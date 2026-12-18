@@ -5,7 +5,8 @@
 // mutated, so every field of a surviving record is preserved exactly.
 import fs from "node:fs";
 
-const ENTRY = `// Keep the first record per id, sort by numeric id, and echo the JSON array.
+const ENTRY = `// Keep the first record per id (stored untouched, so every field is preserved),
+// sort by numeric id, and echo the JSON array.
 const fs = require("node:fs");
 const records = JSON.parse(fs.readFileSync(0, "utf8"));
 
